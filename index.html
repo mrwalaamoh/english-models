@@ -25,41 +25,20 @@
 <body>
 <header>
   <h1>Scientific English — Model Exams</h1>
-  <p>ملف PDF واحد — يفتح على الهاتف ويمكن تحميله</p>
+  <p>ملف PDF واحد — 51 صفحة — يفتح على الهاتف ويمكن تحميله</p>
 </header>
 <main>
   <div class="card">
     <div class="row">
-      <a id="dl" class="btn gold" download="english-models-1-10.pdf" href="#">⬇ تحميل الملف (PDF)</a>
-      <a id="open" class="btn" href="#" target="_blank" rel="noopener">افتح في تبويب جديد ↗</a>
-      <span class="meta" id="meta">جارٍ تحضير الملف…</span>
+      <a class="btn gold" href="english-models-1-10.pdf" download>⬇ تحميل الملف (PDF)</a>
+      <a class="btn" href="english-models-1-10.pdf" target="_blank" rel="noopener">افتح في تبويب جديد ↗</a>
+      <span class="meta">الحجم: 1.50 ميجابايت — 51 صفحة</span>
     </div>
-    <p class="note">إن لم يظهر الملف أدناه على متصفحك، استخدم زر التحميل — الملف كامل وعدد صفحاته 51.</p>
+    <p class="note">الرابط المباشر للملف: <a href="english-models-1-10.pdf">english-models-1-10.pdf</a></p>
   </div>
   <div class="card">
-    <iframe id="view" title="PDF"></iframe>
+    <iframe src="english-models-1-10.pdf" title="PDF"></iframe>
   </div>
 </main>
-<script>window.__PDF_PARTS = [];</script>
-<script src="pdf-b64.js"></script>
-<script>
-(function(){
-  try{
-    var b64 = window.__PDF_PARTS.join("");
-    var bin = atob(b64);
-    var bytes = new Uint8Array(bin.length);
-    for (var i=0;i<bin.length;i++) bytes[i] = bin.charCodeAt(i);
-    var blob = new Blob([bytes], {type:"application/pdf"});
-    var url = URL.createObjectURL(blob);
-    document.getElementById("view").src = url;
-    document.getElementById("dl").href = url;
-    document.getElementById("open").href = url;
-    document.getElementById("meta").textContent = "الحجم: " + (blob.size/1048576).toFixed(2) + " ميجابايت — 51 صفحة";
-    window.__PDF_BYTES = blob.size;
-  }catch(e){
-    document.getElementById("meta").textContent = "تعذر تجهيز الملف في هذا المتصفح: " + e.message;
-  }
-})();
-</script>
 </body>
 </html>
